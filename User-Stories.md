@@ -33,3 +33,20 @@ One test can check that if all five ship's Booleans are true then the function r
 One test for each ship can check that if its Boolean returns false that the function also returns false.
 
 One test can check that if all five ship's Booleans are false then the function also returns false. 
+
+
+Card: 
+
+As a User, I want to be able to place my ships so that I can play a game of battleship.
+
+Conversation:
+
+The user needs to be able to place their five ships before they can play. Battleship is just shooting at water without ships. The ships need to be placed on the board so they are not off the board. This will require a function that checks the user's input to make sure that the ship doesn't extend off of the board and returns an error message if the ship is not on the board. The ships also cannot cross each other. This will require a function that checks the spaces occupied by each ship that is already placed against the spaces that the placed ship will occupy. If they occupy the same space, then an error message is returned. If both these functions are passed then the ship will be added to the game state in the location the user placed it. 
+
+Confirmation:
+
+One test that checks if a ship is placed off the board that the function returns an error message.
+
+One test that tries to place two ships on the same space in various ways to make sure the second function returns an error.
+
+One test that checks if valid ship locations are added to the game state.
