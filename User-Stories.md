@@ -31,3 +31,5 @@ Confirmation:
 One test can check that if all five ship's Booleans are true then the function returns true.
 
 One test for each ship can check that if its Boolean returns false that the function also returns false.
+
+One test can check that if all five ship's Booleans are false then the function also returns false. 
