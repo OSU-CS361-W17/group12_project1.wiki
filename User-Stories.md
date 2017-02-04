@@ -60,3 +60,19 @@ One test that checks if a ship is placed off the board that the function returns
 One test that tries to place two ships on the same space in various ways to make sure the second function returns an error.
 
 One test that checks if valid ship locations are added to the game state.
+
+Card: 
+
+As a player, I want to be able to fire at enemy ships, so that I can play the game.
+
+Conversation: 
+
+Battleship without firing functionality is like a gallery of static boats.
+Clicking on the “fire” button should activate an event. When this event is activated, the client should send an HTTP request to the server with the current game state and the row and column selected in the dropdown menu. 
+The server should determine whether a ship has been hit, by comparing the coordinates and ship locations, and return an updated game state.
+
+Confirmation
+
+One test can check that if the coordinates match a ship location, the result is a hit.
+
+One test can check that if the coordinates match no ship locations, the result is a miss.
