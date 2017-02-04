@@ -8,7 +8,7 @@ each ship object contains its length which is the same as the number of hits req
 to check for a winner another method can call the sinkcheck for each of the player's and computer's ships and reporting a winner if all of either side's ships have been sunk.
 
 Confirmation:
-it should be sufficient to make one test for each ship for sinkcheck calling the subroutine for both a sunken and non-sunkenship. one test should check the endgame identifier for spotting wins, another can check that it correctly reacts when the game should continue.
+it should be sufficient to make one test for sinkcheck calling the subroutine for both a sunken and non-sunkenship. one test should check the endgame identifier for spotting wins, another can check that it correctly reacts when the game should continue.
 
 Card:
 
