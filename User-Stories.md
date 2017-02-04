@@ -71,7 +71,7 @@ Battleship without firing functionality is like a gallery of static boats.
 Clicking on the “fire” button should activate an event. When this event is activated, the client should send an HTTP request to the server with the current game state and the row and column selected in the dropdown menu. 
 The server should determine whether a ship has been hit, by comparing the coordinates and ship locations, and return an updated game state.
 
-Confirmation
+Confirmation:
 
 One test can check that if the coordinates match a ship location, the result is a hit.
 
